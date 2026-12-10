@@ -2,10 +2,6 @@
 
 Research code preparation package for **Electronic health record data provenance and measurement patterns in cross-database ICU mortality prediction: a study of patients with multimorbidity**.
 
-## Scope and status
-
-This package contains the five available analysis notebooks used in the later study stages. It is a **partial reproduction package**, not a verified end-to-end release. The upstream cohort-generation and routine clinical (A16) baseline training code are not present in the supplied source files and must be added before claiming complete reproducibility. The notebooks were not rerun against credentialed data after packaging. The environment file is an unpinned starting environment, not a record of the exact original software versions. The original DuckDB and other package versions should be recorded from the research workstation before release (hash behavior may vary with software versions).
-
 ## Data access
 
 MIMIC-IV v3.1: https://physionet.org/content/mimiciv/3.1/
