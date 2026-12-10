@@ -27,5 +27,3 @@ Set `ICU_DATA_ROOT` to the local data directory and `ICU_WORK_ROOT` to the local
 3. `MIMIC_JBI_Stage20C_22.ipynb` — temperature-source comparison, factorial analysis, forward measurement reduction and initial reverse validation. The supplied corrected Stage 20E cell is incorporated.
 4. `MIMIC_JBI_Stage21_22_FINAL_RESUME.ipynb` — complete remaining reverse-validation models and final calibration/operating comparisons.
 5. `MIMIC_JBI_Stage23_FINAL_FIGURES.ipynb` — ROC/PR curves, decision curves and TreeSHAP. Final manuscript composite figure layout was prepared separately; these notebooks do not reproduce every final panel arrangement.
-
-Run sequentially using local output directories. The full cohort contains 22,858 MIMIC-IV and 53,320 eICU-CRD ICU stays; these counts serve as consistency checks, not included data. Do not disable cohort checks merely to make the code run.
