@@ -45,11 +45,3 @@ The four intermediate files must be generated from the corresponding upstream sc
 5. `MIMIC_JBI_Stage23_FINAL_FIGURES.ipynb` — ROC/PR curves, decision curves and TreeSHAP. Final manuscript composite figure layout was prepared separately; these notebooks do not reproduce every final panel arrangement.
 
 Run sequentially using local output directories. The full cohort contains 22,858 MIMIC-IV and 53,320 eICU-CRD ICU stays; these counts serve as consistency checks, not included data. Do not disable cohort checks merely to make the code run.
-
-## Before public release
-
-- Add and review the original upstream cohort and A16 scripts, and final figure assembly scripts if needed.
-- Export exact environment versions from the original workstation and verify the package against a clean authorized execution.
-- Inspect code, metadata and all staged files for credentialed information, personal paths and secrets. Keep outputs stripped from notebooks.
-- Obtain author approval for licensing and public release; do not add a license without agreement.
-- Cite the actual public repository URL in the manuscript only after it exists and the code is accessible.
