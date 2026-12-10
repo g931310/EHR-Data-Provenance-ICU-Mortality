@@ -1,0 +1,17 @@
+name: ehr-icu-mortality
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - xgboost
+  - duckdb
+  - pyarrow
+  - matplotlib
+  - joblib
+  - jupyterlab
+  - ipykernel
+  - nbformat
