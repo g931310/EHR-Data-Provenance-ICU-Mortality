@@ -8,7 +8,7 @@ MIMIC-IV v3.1: https://physionet.org/content/mimiciv/3.1/
 
  eICU-CRD v2.0: https://physionet.org/content/eicu-crd/2.0/
 
-Obtain access through PhysioNet and follow the applicable data-use agreements. No credentialed data, patient-level outputs, hospital identifiers, fitted model artifacts or notebook outputs are distributed here. Execute locally on authorized infrastructure only. Do not commit generated data or model files. Review every staged file before making a repository public.
+Obtain access through PhysioNet and follow the applicable data-use agreements. No credentialed data, patient-level outputs, hospital identifiers, fitted model artifacts or notebook outputs are distributed here. Execute locally on authorized infrastructure only.
 
 ## Setup
 
