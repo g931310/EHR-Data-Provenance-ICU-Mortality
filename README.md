@@ -20,18 +20,6 @@ jupyter lab
 
 Set `ICU_DATA_ROOT` to the local data directory and `ICU_WORK_ROOT` to the local analysis work directory before launching Jupyter, or modify the configuration cell in each notebook. The original directory structure below is retained for compatibility. Set the MIMIC, eICU and nurseCharting paths explicitly in the notebook when automatic discovery is ambiguous.
 
-## Required upstream files (not included)
-
-Under `ICU_DATA_ROOT`:
-
-- `eICU_external_validation_stage5_multiwindow/LOCAL_ONLY/mimic_harmonized_all_windows.parquet`
-- `eICU_external_validation_stage5_multiwindow/LOCAL_ONLY/eicu_harmonized_all_windows.parquet`
-- `MIMIC_eICU_stage16_multimorbidity/LOCAL_ONLY/24h_A16_oof.parquet`
-- `MIMIC_eICU_stage16_multimorbidity/LOCAL_ONLY/24h_A16_external.parquet`
-- Local raw MIMIC-IV and eICU-CRD files, including nurseCharting.
-
-The four intermediate files must be generated from the corresponding upstream scripts under credentialed access. Do not publish these files.
-
 ## Execution order
 
 1. `MIMIC_JBI_Stage16_18_v4.ipynb` — matched cohort checks, measurement extraction, static/dynamic features and baseline model comparisons.
